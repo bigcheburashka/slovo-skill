@@ -1,6 +1,7 @@
 ---
 name: slovo
 description: Transcribe local audio or video using Slovo in a browser, track recognition progress, or retrieve a Slovo transcript with timestamps and speakers for notes, quotes or action items. Use for Slovo and slovoai.me requests, including «расшифруй запись в Slovo». Requires browser control for direct transcription.
+license: MIT-0
 ---
 
 # Slovo
