@@ -1,0 +1,33 @@
+{
+  "name": "slovo",
+  "version": "1.0.0",
+  "description": "Transcribe local audio and video with Slovo. Get progress or a transcript with timestamps and speakers. Расшифровка аудио и видео в локальном браузере.",
+  "author": {
+    "name": "bigcheburashka"
+  },
+  "homepage": "https://slovoai.me/",
+  "repository": "https://github.com/bigcheburashka/slovo-skill",
+  "keywords": [
+    "slovo",
+    "transcription",
+    "audio",
+    "video",
+    "speech-to-text",
+    "расшифровка"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Slovo",
+    "shortDescription": "Расшифровка аудио и видео в локальном браузере",
+    "longDescription": "Выберите запись для Slovo. В режиме «Без деталей» агент сообщает ход обработки. В полном режиме можно получить текст с таймкодами и список решений. Для работы нужен доступ к локальному браузеру.",
+    "developerName": "bigcheburashka",
+    "category": "Productivity",
+    "websiteURL": "https://slovoai.me/",
+    "defaultPrompt": [
+      "Расшифруй выбранную запись в Slovo. Сообщи только прогресс и готовность, не читай текст.",
+      "Расшифруй встречу в Slovo и выпиши решения с таймкодами.",
+      "Transcribe my recording in Slovo and return the text with timestamps."
+    ],
+    "logo": "./assets/icon.png"
+  }
+}
