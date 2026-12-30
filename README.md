@@ -31,12 +31,18 @@ Slovo обрабатывает запись локально. В полном р
 
 Choose one method and start a new session. Browser access is configured separately.
 
-[Скачать скилл / Download ZIP](https://github.com/bigcheburashka/slovo-skill/releases/latest/download/slovo.zip) · [skills.sh](https://www.skills.sh/bigcheburashka/slovo-skill/slovo) · [Все версии / Releases](https://github.com/bigcheburashka/slovo-skill/releases)
+[Скачать скилл / Download ZIP](https://github.com/bigcheburashka/slovo-skill/releases/latest/download/slovo.zip) · [ClawHub](https://clawhub.ai/bigcheburashka/skills/slovo) · [skills.sh](https://www.skills.sh/bigcheburashka/slovo-skill/slovo) · [Все версии / Releases](https://github.com/bigcheburashka/slovo-skill/releases)
 
 ### Skills CLI
 
 ```bash
 npx skills add bigcheburashka/slovo-skill --skill slovo
+```
+
+### ClawHub / OpenClaw
+
+```bash
+clawhub install @bigcheburashka/slovo --version 1.0.3
 ```
 
 ### Hermes
