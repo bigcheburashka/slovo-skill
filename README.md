@@ -43,6 +43,10 @@ npx skills add bigcheburashka/slovo-skill --skill slovo
 hermes skills install https://raw.githubusercontent.com/bigcheburashka/slovo-skill/main/skills/slovo/SKILL.md
 ```
 
+Если Hermes блокирует загрузку по ссылке, используйте [архив GitHub](https://github.com/bigcheburashka/slovo-skill/archive/refs/heads/main.zip). Скопируйте из него папку `skills/slovo` в `~/.hermes/skills/slovo` или в `$HERMES_HOME/skills/slovo` для отдельного профиля. В списке `hermes skills list` появится `slovo`.
+
+If Hermes blocks the download, copy `skills/slovo` from the repository ZIP into `~/.hermes/skills/slovo` or your profile's `$HERMES_HOME/skills/slovo`. Check the result with `hermes skills list`.
+
 ### Codex
 
 ```bash
