@@ -31,6 +31,8 @@ Slovo обрабатывает запись локально. В полном р
 
 Choose one method and start a new session. Browser access is configured separately.
 
+[Скачать скилл / Download ZIP](https://github.com/bigcheburashka/slovo-skill/releases/latest/download/slovo.zip) · [skills.sh](https://www.skills.sh/bigcheburashka/slovo-skill/slovo) · [Все версии / Releases](https://github.com/bigcheburashka/slovo-skill/releases)
+
 ### Skills CLI
 
 ```bash
@@ -43,9 +45,9 @@ npx skills add bigcheburashka/slovo-skill --skill slovo
 hermes skills install https://raw.githubusercontent.com/bigcheburashka/slovo-skill/main/skills/slovo/SKILL.md
 ```
 
-Если Hermes блокирует загрузку по ссылке, используйте [архив GitHub](https://github.com/bigcheburashka/slovo-skill/archive/refs/heads/main.zip). Скопируйте из него папку `skills/slovo` в `~/.hermes/skills/slovo` или в `$HERMES_HOME/skills/slovo` для отдельного профиля. В списке `hermes skills list` появится `slovo`.
+Если Hermes блокирует загрузку по ссылке, распакуйте [slovo.zip](https://github.com/bigcheburashka/slovo-skill/releases/latest/download/slovo.zip) в `~/.hermes/skills/` или в `$HERMES_HOME/skills/` для отдельного профиля. Проверьте, что в списке `hermes skills list` появился `slovo`.
 
-If Hermes blocks the download, copy `skills/slovo` from the repository ZIP into `~/.hermes/skills/slovo` or your profile's `$HERMES_HOME/skills/slovo`. Check the result with `hermes skills list`.
+If Hermes blocks the download, extract `slovo.zip` into `~/.hermes/skills/` or your profile's `$HERMES_HOME/skills/`. Check the result with `hermes skills list`.
 
 ### Codex
 
@@ -63,9 +65,9 @@ claude plugin install slovo@slovo-skill
 
 ### Вручную / Manual
 
-[Скачайте архив репозитория](https://github.com/bigcheburashka/slovo-skill/archive/refs/heads/main.zip) и скопируйте папку [skills/slovo](skills/slovo) в каталог скиллов вашего клиента.
+Распакуйте [slovo.zip](https://github.com/bigcheburashka/slovo-skill/releases/latest/download/slovo.zip) в каталог скиллов вашего клиента. Внутри должна появиться папка `slovo` с файлом `SKILL.md`.
 
-Extract the repository ZIP and copy the `skills/slovo` folder into your client's skills directory. The folder contains the instructions and optional Codex display metadata.
+Extract `slovo.zip` into your client's skills directory. The resulting path should be `slovo/SKILL.md` inside that directory.
 
 ## English
 
