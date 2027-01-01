@@ -1,6 +1,6 @@
 {
   "name": "slovo",
-  "version": "1.0.4",
+  "version": "1.1.0",
   "description": "Transcribe local audio and video with Slovo. Get progress or a transcript with timestamps and speakers. Расшифровка аудио и видео в локальном браузере.",
   "author": {
     "name": "bigcheburashka"
