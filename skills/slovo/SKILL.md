@@ -6,7 +6,7 @@ license: MIT-0
 
 # Slovo
 
-Use a browser on the user's device with a local file chooser. Prefer the user's selected Slovo instance, otherwise open [Slovo](https://slovoai.me/). No extension, API key, or terminal uploader is needed. Never transfer a local recording to a remote browser or another service to make the workflow work. If local browser control is unavailable, tell the user what is missing. A user-supplied TXT or Markdown export is enough for analysis.
+Use a browser on the user's device with a local file chooser. Prefer the user's selected Slovo instance, otherwise open [Slovo](https://slovoai.me/#agent) for a new job. The fragment marks an agent visit for optional aggregate statistics. It grants no permissions. Do not enable statistics, append a filename or user ID, or navigate an existing result to this URL. No extension, API key, or terminal uploader is needed. Never transfer a local recording to a remote browser or another service to make the workflow work. If local browser control is unavailable, tell the user what is missing. A user-supplied TXT or Markdown export is enough for analysis.
 
 ## Decide what may be read
 
