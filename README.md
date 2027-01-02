@@ -2,9 +2,21 @@
 
 [Slovo](https://slovoai.me/) распознаёт речь в браузере на вашем устройстве. Агент может запустить расшифровку, следить за прогрессом или подготовить конспект с таймкодами. Для управления сайтом агенту нужен доступ к **локальному браузеру** с выбором файла. Расширение и ключ API не требуются.
 
+Чтобы проверить цитату, нажмите на таймкод в Slovo и прослушайте фрагмент. Запись с микрофона можно скачать в WAV или MP3. Для конспекта достаточно текста с таймкодами.
+
 [Инструкция для агента](https://slovoai.me/llms.txt) · [SKILL.md](skills/slovo/SKILL.md) · [Установка / Install](#install) · [English](#english)
 
 Для Slovo и будущей английской версии `Speech2.me` нужен один скилл `slovo`. Если расшифровка уже открыта, оставьте её в той же вкладке.
+
+## Как работать без интернета
+
+Скилл — это инструкция для агента. Распознавание выполняет Slovo в браузере на вашем устройстве. Скилл не устанавливает модели и не ограничивает сетевой доступ агента.
+
+1. Пока есть интернет, установите скилл и откройте Slovo. Выберите язык записи и режим обработки. Нажмите **Настройки → Как это работает → Скачать заранее**.
+2. Отключите сеть, откройте Slovo в том же профиле браузера и проверьте короткую запись. Если модель отсутствует, вернитесь к загрузке до начала работы.
+3. Для полностью локальной работы нужен агент с локальной моделью и управлением браузером без сети. Дайте ему установленную инструкцию и укажите нужную вкладку. Если агент требует облачного подключения, можно расшифровать запись самостоятельно в Slovo.
+
+Не отправляйте запись в удалённый браузер. Если делитесь экспортом в чате, его содержимое становится доступно сервису чата.
 
 ## Попробовать без установки
 
@@ -95,7 +107,23 @@ Extract `slovo.zip` into your client's skills directory. The resulting path shou
 
 Use one `slovo` skill for Slovo and the upcoming English site `Speech2.me`. Keep an existing transcript in its original tab.
 
-[Slovo](https://slovoai.me/) transcribes audio and video on your device. An agent can operate the site with local browser controls and a file chooser. No extension or API key is required. To try it without installing a skill, send one of these prompts.
+Click a timestamp in Slovo to check a quote against the recording. You can save microphone recordings as WAV or MP3. A timestamped transcript is enough for a summary.
+
+[Slovo](https://slovoai.me/) transcribes audio and video on your device. An agent can operate the site with local browser controls and a file chooser. Slovo requires no extension or API key.
+
+### Work offline
+
+The skill gives the agent instructions. It does not install models or restrict the agent's network access.
+
+1. While online, install the skill and open Slovo. Select the recording language and processing mode. Choose **Settings → How it works → Download now**.
+2. Disconnect, reopen the same site in the same browser profile and try a short recording. Download any missing models before you need them.
+3. For an entirely offline workflow, use a local model and an agent that can operate the browser offline. Point it to the installed skill and the selected tab. If your agent requires a cloud connection, you can still transcribe in Slovo yourself.
+
+Keep recordings out of remote browsers. Sharing an export in a chat gives the chat service access to its contents.
+
+### Try without installing the skill
+
+Send one of these prompts while online.
 
 **Status only** is the default.
 
