@@ -1,7 +1,7 @@
 {
   "name": "slovo",
-  "version": "1.1.0",
-  "description": "Transcribe local audio and video with Slovo. Get progress or a transcript with timestamps and speakers. Расшифровка аудио и видео в локальном браузере.",
+  "version": "1.2.0",
+  "description": "Transcribe audio or video in Slovo, track progress or search a selected export with or without Slovo MCP. Расшифровка в браузере и поиск по тексту.",
   "author": {
     "name": "bigcheburashka"
   },
@@ -9,6 +9,7 @@
   "repository": "https://github.com/bigcheburashka/slovo-skill",
   "keywords": [
     "slovo",
+    "speech2.me",
     "transcription",
     "audio",
     "video",
@@ -18,8 +19,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Slovo",
-    "shortDescription": "Расшифровка аудио и видео в локальном браузере",
-    "longDescription": "Выберите запись для Slovo. В режиме «Без деталей» агент сообщает ход обработки. В полном режиме можно получить текст с таймкодами и список решений. Для работы нужен доступ к локальному браузеру.",
+    "shortDescription": "Расшифровка в Slovo и поиск по готовому тексту",
+    "longDescription": "Для расшифровки аудио или видео нужен локальный браузер. В режиме «Без деталей» агент сообщает только ход обработки. В полном режиме агент может найти цитату с таймкодом в выбранной вкладке, в готовом файле или в экспорте JSON через Slovo MCP.",
     "developerName": "bigcheburashka",
     "category": "Productivity",
     "websiteURL": "https://slovoai.me/",
